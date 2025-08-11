@@ -4,9 +4,9 @@ This repository contains the analysis and results for a project focused on detec
 
 The complete analysis and model development process are detailed in a Kaggle notebook.
 
-**Kaggle Notebook:** [Credit Card Fraud Detection Analysis](https://www.kaggle.com/code/sachinkanchan92/credit-card-fraud-detection-analysis)
+**My Kaggle Notebook:** [Credit Card Fraud Detection Analysis](https://www.kaggle.com/code/sachinkanchan92/credit-card-fraud-detection-analysis)
 
-**Kaggle Dataset:**  [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+**Dataset:**  [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 
 ---
 
